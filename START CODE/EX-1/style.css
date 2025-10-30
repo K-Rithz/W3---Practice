@@ -1,0 +1,37 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+
+div {
+    background-color: white;
+    padding: 20px 15px;
+    margin : 30px 100px;
+    border-radius: 10px;
+    border-width: 1px;
+}
+
+button {
+    border-radius: 30px;
+    border: none;
+    padding: 5px 7px;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: aquamarine;
+}
+
+.bg1 {
+    background-color: lightseagreen;
+    color: white;
+}
+
+.bg2 {
+    background-color: darkorange;
+}
+
+.bg3 {
+    background-color: darkorchid;
+    color: white;
+}
